@@ -1,0 +1,60 @@
+# pico_Oscilloscope — MicroPython (Raspberry Pi Pico + ILI9341)
+# 保留并跟踪：*.py 源码、fonts/*.c 字体数据、.micropico（MicroPico 靠它识别项目）、
+#             .vscode/*.json 与 pico_Oscilloscope.code-workspace（团队共享配置）
+
+# --- Python / MicroPython 编译产物与缓存 ---
+__pycache__/
+*.py[cod]
+*$py.class
+# mpy-cross 预编译字节码
+*.mpy
+
+# --- 虚拟环境 / 本地工具缓存 ---
+.venv/
+venv/
+env/
+.micropico-stubs/
+.pico-w-go/
+
+# --- 固件与二进制镜像（下载或编译产物，非源码）---
+*.uf2
+*.bin
+*.hex
+*.elf
+*.map
+
+# --- 构建、打包、测试与 lint 缓存 ---
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- VS Code：保留共享配置，忽略个人本地文件 ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# --- 其他编辑器 / 操作系统 ---
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- 日志、临时与备份文件 ---
+*.log
+*.tmp
+*.bak
+*.orig
+.ipynb_checkpoints/
